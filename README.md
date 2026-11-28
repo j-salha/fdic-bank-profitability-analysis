@@ -28,3 +28,6 @@ Python · pandas · NumPy · Matplotlib · Seaborn · statsmodels · Jupyter Not
 
 ## Limitations
 The analysis uses a single-quarter cross-sectional dataset. Results indicate statistical associations and should not be interpreted as causal effects.
+
+## Data Source
+Data obtained from the [FDIC BankFind Suite – Bulk Data Download](https://banks.data.fdic.gov/bankfind-suite/bulkData/bulkDataDownload).
